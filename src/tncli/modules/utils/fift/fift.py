@@ -1,4 +1,3 @@
-import io
 import os
 import shlex
 import subprocess

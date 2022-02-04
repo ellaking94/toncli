@@ -11,7 +11,7 @@ gr = Fore.GREEN
 rs = Style.RESET_ALL
 
 project_root = os.path.realpath(__file__)
-project_root = "/".join(project_root.split("/")[:-5])  # get root folder of tncli/src
+project_root = "/".join(project_root.split("/")[:-4])  # get root folder of tncli/src
 
 # Folder to store config files in
 config_folder = user_config_dir('tncli')

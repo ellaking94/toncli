@@ -1,6 +1,6 @@
 import os
 import sys
-from typing import Tuple, Optional
+from typing import Tuple
 
 from colorama import Fore, Style
 
